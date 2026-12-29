@@ -19,8 +19,8 @@ NHN Cloud AI 팩토리 MLOps 과정에서 만난 다섯 명입니다. 2026년 10
     <td width="110" align="center"><a href="https://github.com/seongyunu6"><img src="https://github.com/seongyunu6.png?size=200" width="90" alt="우성윤"></a></td>
     <td width="740">
       <b>우성윤</b> · 서버와 클러스터<br>
-      <!-- 우성윤 한 줄 소개: 이 줄을 지우고 "문장<br>" 을 넣기 -->
-      <a href="https://github.com/seongyunu6">GitHub</a>
+      서버가 멈춰도 서비스는 이어지도록, 클러스터를 구성하고 복구를 자동화합니다.<br>
+      <a href="https://github.com/seongyunu6">GitHub</a> · <a href="https://app.notion.com/p/Cloud-Infrastructure-MLOps-Engineer-4437efae7a8c81c69b71fad1da15e3f2">포트폴리오</a>
     </td>
   </tr>
   <tr>
