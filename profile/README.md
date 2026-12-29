@@ -1,5 +1,12 @@
 ![불량제로 팀. 함께 만들고, 일부러 멈춰 보고, 다시 고치는 다섯 명입니다](banner.gif)
 
+## 함께 만든 것
+
+<p align="center">
+  <a href="https://github.com/team-zerodefect/zerodefect"><img src="repo-phase2.png" alt="불량제로 2차 저장소로 이동. 생산라인 사진을 계속 검사하고 운영하는 플랫폼" width="408"></a>
+  <a href="https://github.com/team-zerodefect/zerodefect/tree/phase1"><img src="repo-phase1.png" alt="불량제로 1차 저장소로 이동. 제품 사진을 올리면 AI가 표면 결함을 찾는 웹 서비스" width="408"></a>
+</p>
+
 ## 우리는
 
 NHN Cloud AI 팩토리 MLOps 과정에서 만난 다섯 명입니다. 2026년 10월부터 12월까지 한 팀으로 두 번의 프로젝트를 함께했습니다. AI 모델을 만드는 데서 끝내지 않고, 서비스를 직접 배포하고 운영하는 데까지 해 봤습니다.
@@ -55,11 +62,5 @@ NHN Cloud AI 팩토리 MLOps 과정에서 만난 다섯 명입니다. 2026년 10
 - **일부러 고장 냈습니다.** 돌아가는 서버를 끄고 접속 입구를 막아 보면서 약한 곳을 찾아 고쳤습니다.
 - **바꾼 내용은 PR로 남겼습니다.** 두 번째 프로젝트에서만 PR 130여 개를 합쳤습니다.
 
-## 함께 만든 것
-
-| 프로젝트 | 기간 | 소개 |
-|---|---|---|
-| [불량제로 2차](https://github.com/team-zerodefect/zerodefect) | 2026.12 | 생산라인 사진을 계속 검사하고 운영까지 하는 플랫폼 |
-| [불량제로 1차](https://github.com/team-zerodefect/zerodefect/tree/phase1) | 2026.10~11 | 제품 사진을 올리면 AI가 표면 결함을 찾는 웹 서비스 |
 
 구성과 기술, 시험 결과는 각 저장소의 README에 있습니다.
