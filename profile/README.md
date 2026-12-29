@@ -35,7 +35,7 @@ NHN Cloud AI 팩토리 MLOps 과정에서 만난 다섯 명입니다. 2026년 10
     <td width="110" align="center"><a href="https://github.com/wonair1"><img src="https://github.com/wonair1.png?size=200" width="90" alt="지연궁"></a></td>
     <td width="740">
       <b>지연궁</b> · 검사와 AI 모델<br>
-      <!-- 지연궁 한 줄 소개: 이 줄을 지우고 "문장<br>" 을 넣기 -->
+      문제가 생기면 원인부터 찾고, 고친 뒤에는 정말 고쳐졌는지 다시 확인합니다.<br>
       <a href="https://github.com/wonair1">GitHub</a> · <a href="https://sites.google.com/view/jiyeongung-kr/%ED%99%88">포트폴리오</a>
     </td>
   </tr>
