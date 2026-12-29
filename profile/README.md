@@ -8,35 +8,43 @@ NHN Cloud AI 팩토리 MLOps 과정에서 만난 다섯 명입니다. 2026년 10
 
 <table>
   <tr>
-    <td align="center" width="20%">
-      <a href="https://github.com/1230seongjun"><img src="https://github.com/1230seongjun.png?size=200" width="100" alt="조성준"></a><br>
-      <b>조성준</b><br>
-      팀장 · 보안과 알림<br>
-      <a href="https://github.com/1230seongjun">1230seongjun</a>
+    <td width="110" align="center"><a href="https://github.com/1230seongjun"><img src="https://github.com/1230seongjun.png?size=200" width="90" alt="조성준"></a></td>
+    <td width="740">
+      <b>조성준</b> · 팀장 · 보안과 알림<br>
+      배포가 "성공"으로 끝났는지가 아니라, 서비스가 실제로 살아 있는지를 확인하는 엔지니어를 목표로 합니다.<br>
+      <a href="https://github.com/1230seongjun">GitHub</a> · <a href="https://app.notion.com/p/4416c945cbdc81deabc7c58e78eb4e24">포트폴리오</a>
     </td>
-    <td align="center" width="20%">
-      <a href="https://github.com/seongyunu6"><img src="https://github.com/seongyunu6.png?size=200" width="100" alt="우성윤"></a><br>
-      <b>우성윤</b><br>
-      서버와 클러스터<br>
-      <a href="https://github.com/seongyunu6">seongyunu6</a>
+  </tr>
+  <tr>
+    <td width="110" align="center"><a href="https://github.com/seongyunu6"><img src="https://github.com/seongyunu6.png?size=200" width="90" alt="우성윤"></a></td>
+    <td width="740">
+      <b>우성윤</b> · 서버와 클러스터<br>
+      <!-- 우성윤 한 줄 소개: 이 줄을 지우고 "문장<br>" 을 넣기 -->
+      <a href="https://github.com/seongyunu6">GitHub</a>
     </td>
-    <td align="center" width="20%">
-      <a href="https://github.com/junhwan12"><img src="https://github.com/junhwan12.png?size=200" width="100" alt="장준환"></a><br>
-      <b>장준환</b><br>
-      모니터링과 관제<br>
-      <a href="https://github.com/junhwan12">junhwan12</a>
+  </tr>
+  <tr>
+    <td width="110" align="center"><a href="https://github.com/junhwan12"><img src="https://github.com/junhwan12.png?size=200" width="90" alt="장준환"></a></td>
+    <td width="740">
+      <b>장준환</b> · 모니터링과 관제<br>
+      각 구성 요소가 어떻게 연결되어 하나의 서비스를 이루는지 이해하는 데 관심이 있습니다.<br>
+      <a href="https://github.com/junhwan12">GitHub</a> · <a href="https://app.notion.com/p/4234bb5586a980c0b355c7a30ec7237e">포트폴리오</a>
     </td>
-    <td align="center" width="20%">
-      <a href="https://github.com/wonair1"><img src="https://github.com/wonair1.png?size=200" width="100" alt="지연궁"></a><br>
-      <b>지연궁</b><br>
-      검사와 AI 모델<br>
-      <a href="https://github.com/wonair1">wonair1</a>
+  </tr>
+  <tr>
+    <td width="110" align="center"><a href="https://github.com/wonair1"><img src="https://github.com/wonair1.png?size=200" width="90" alt="지연궁"></a></td>
+    <td width="740">
+      <b>지연궁</b> · 검사와 AI 모델<br>
+      <!-- 지연궁 한 줄 소개: 이 줄을 지우고 "문장<br>" 을 넣기 -->
+      <a href="https://github.com/wonair1">GitHub</a> · <a href="https://sites.google.com/view/jiyeongung-kr/%ED%99%88">포트폴리오</a>
     </td>
-    <td align="center" width="20%">
-      <a href="https://github.com/cksgml0614"><img src="https://github.com/cksgml0614.png?size=200" width="100" alt="김찬희"></a><br>
-      <b>김찬희</b><br>
-      배포와 분석 LLM<br>
-      <a href="https://github.com/cksgml0614">cksgml0614</a>
+  </tr>
+  <tr>
+    <td width="110" align="center"><a href="https://github.com/cksgml0614"><img src="https://github.com/cksgml0614.png?size=200" width="90" alt="김찬희"></a></td>
+    <td width="740">
+      <b>김찬희</b> · 배포와 분석 LLM<br>
+      <!-- 김찬희 한 줄 소개: 이 줄을 지우고 "문장<br>" 을 넣기 -->
+      <a href="https://github.com/cksgml0614">GitHub</a> · <a href="https://app.notion.com/p/42efc23a368b805ebc15d0a8e9beaecc">포트폴리오</a>
     </td>
   </tr>
 </table>
