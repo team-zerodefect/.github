@@ -11,7 +11,7 @@ NHN Cloud AI 팩토리 MLOps 과정에서 만난 다섯 명입니다. 2026년 10
     <td width="110" align="center"><a href="https://github.com/1230seongjun"><img src="https://github.com/1230seongjun.png?size=200" width="90" alt="조성준"></a></td>
     <td width="740">
       <b>조성준</b> · 팀장 · 보안과 알림<br>
-      배포가 "성공"으로 끝났는지가 아니라, 서비스가 실제로 살아 있는지를 확인하는 엔지니어를 목표로 합니다.<br>
+      배포 성공에 안주하지 않고, 장애에 미리 대비하는 인프라 엔지니어를 목표로 합니다.<br>
       <a href="https://github.com/1230seongjun">GitHub</a> · <a href="https://app.notion.com/p/4416c945cbdc81deabc7c58e78eb4e24">포트폴리오</a>
     </td>
   </tr>
