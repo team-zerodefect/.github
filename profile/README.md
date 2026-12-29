@@ -1,42 +1,57 @@
-![불량제로 ZeroDefect. 공장의 폐쇄망 안에서 제품 표면의 결함을 찾는 AI 검사 플랫폼](banner.gif)
+![불량제로 팀. 함께 만들고, 일부러 멈춰 보고, 다시 고치는 다섯 명입니다](banner.gif)
 
-생산라인에서 들어오는 전기 정류자 표면 사진을 AI가 먼저 모두 검사하고, 사람은 AI가 확정하지 못한 사진만 판정합니다. 검사, 재학습, 운영 관제를 웹 하나에서 처리합니다.
+## 우리는
 
-NHN Cloud AI 팩토리 MLOps 과정에서 5명이 함께 만들었습니다.
+NHN Cloud AI 팩토리 MLOps 과정에서 만난 다섯 명입니다. 2026년 10월부터 12월까지 한 팀으로 두 번의 프로젝트를 함께했습니다. AI 모델을 만드는 데서 끝내지 않고, 서비스를 직접 배포하고 운영하는 데까지 해 봤습니다.
 
-![OPS 통합 관제 화면](ops.png)
+## 팀원
 
-생산라인과 모델, 서버 상태를 한 화면에서 보는 **OPS 통합 관제**입니다. 화면의 숫자는 예시 데이터입니다.
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://github.com/1230seongjun"><img src="https://github.com/1230seongjun.png?size=200" width="100" alt="조성준"></a><br>
+      <b>조성준</b><br>
+      팀장 · 보안과 알림<br>
+      <a href="https://github.com/1230seongjun">1230seongjun</a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/seongyunu6"><img src="https://github.com/seongyunu6.png?size=200" width="100" alt="우성윤"></a><br>
+      <b>우성윤</b><br>
+      서버와 클러스터<br>
+      <a href="https://github.com/seongyunu6">seongyunu6</a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/junhwan12"><img src="https://github.com/junhwan12.png?size=200" width="100" alt="장준환"></a><br>
+      <b>장준환</b><br>
+      모니터링과 관제<br>
+      <a href="https://github.com/junhwan12">junhwan12</a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/wonair1"><img src="https://github.com/wonair1.png?size=200" width="100" alt="지연궁"></a><br>
+      <b>지연궁</b><br>
+      검사와 AI 모델<br>
+      <a href="https://github.com/wonair1">wonair1</a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/cksgml0614"><img src="https://github.com/cksgml0614.png?size=200" width="100" alt="김찬희"></a><br>
+      <b>김찬희</b><br>
+      배포와 분석 LLM<br>
+      <a href="https://github.com/cksgml0614">cksgml0614</a>
+    </td>
+  </tr>
+</table>
 
-## 저장소
+## 함께 일한 방식
 
-| 저장소 | 내용 |
-|---|---|
-| [zerodefect](https://github.com/team-zerodefect/zerodefect) | 검사 서비스, 모델 학습 코드, 쿠버네티스 배포 설정. `main`이 2차, [`phase1`](https://github.com/team-zerodefect/zerodefect/tree/phase1)이 1차 프로젝트 |
-| platform (비공개) | 쿠버네티스 클러스터를 설치하는 Ansible 코드, 저장소 서버 설정 |
+- **각자 만들어 보고 하나로 모았습니다.** 두 번째 프로젝트는 다섯 명이 저마다 인프라를 구성한 뒤, 비교해서 하나를 팀의 기준으로 정했습니다.
+- **일부러 고장 냈습니다.** 돌아가는 서버를 끄고 접속 입구를 막아 보면서 약한 곳을 찾아 고쳤습니다.
+- **바꾼 내용은 PR로 남겼습니다.** 두 번째 프로젝트에서만 PR 130여 개를 합쳤습니다.
 
-처음 보신다면 [zerodefect의 README](https://github.com/team-zerodefect/zerodefect#readme)부터 읽어 주세요. 구성, 기술을 고른 이유, 장애 시험 결과를 정리했습니다.
+## 함께 만든 것
 
-## 인프라 구조
-
-![불량제로 인프라 구조도](infra.png)
-
-## 주요 기술
-
-| 영역 | 기술 |
-|---|---|
-| 클러스터 | Kubernetes, Cilium, Ansible |
-| 배포 | Tekton, Argo CD, Kustomize |
-| 검사와 모델 | FastAPI, PyTorch, MLflow, RabbitMQ |
-| 데이터 | PostgreSQL(CloudNativePG), SeaweedFS |
-| 운영 | Prometheus, Grafana, Loki, llama.cpp(Qwen2.5-14B) |
-
-## 팀
-
-| 이름 | 담당 | GitHub |
+| 프로젝트 | 기간 | 소개 |
 |---|---|---|
-| 조성준 (팀장) | 네트워크 정책과 웹 보안, 알림 관리, 배포 전 검사 | [1230seongjun](https://github.com/1230seongjun) |
-| 우성윤 | 클러스터와 서버 구성, 서버 장애 복구 자동화 | [seongyunu6](https://github.com/seongyunu6) |
-| 장준환 | 생산라인과 인프라 모니터링, 통합 관제 | [junhwan12](https://github.com/junhwan12) |
-| 지연궁 | 비동기 검사, 모델 서버, 재학습 | [wonair1](https://github.com/wonair1) |
-| 김찬희 | CI/CD와 배포 설정, DB 구성, 분석 LLM | [cksgml0614](https://github.com/cksgml0614) |
+| [불량제로 2차](https://github.com/team-zerodefect/zerodefect) | 2026.12 | 생산라인 사진을 계속 검사하고 운영까지 하는 플랫폼 |
+| [불량제로 1차](https://github.com/team-zerodefect/zerodefect/tree/phase1) | 2026.10~11 | 제품 사진을 올리면 AI가 표면 결함을 찾는 웹 서비스 |
+
+구성과 기술, 시험 결과는 각 저장소의 README에 있습니다.
