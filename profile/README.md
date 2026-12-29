@@ -43,7 +43,7 @@ NHN Cloud AI 팩토리 MLOps 과정에서 만난 다섯 명입니다. 2026년 10
     <td width="110" align="center"><a href="https://github.com/cksgml0614"><img src="https://github.com/cksgml0614.png?size=200" width="90" alt="김찬희"></a></td>
     <td width="740">
       <b>김찬희</b> · 배포와 분석 LLM<br>
-      <!-- 김찬희 한 줄 소개: 이 줄을 지우고 "문장<br>" 을 넣기 -->
+      배포 파이프라인부터 GPU 위의 LLM까지, AI 서비스가 돌아가는 인프라를 만듭니다.<br>
       <a href="https://github.com/cksgml0614">GitHub</a> · <a href="https://app.notion.com/p/42efc23a368b805ebc15d0a8e9beaecc">포트폴리오</a>
     </td>
   </tr>
